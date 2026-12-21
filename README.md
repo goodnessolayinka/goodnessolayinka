@@ -1,4 +1,4 @@
-### Goodness Olayinka Akinlolouwa
+### Goodness Olayinka Akinloluwa
 
 Full-stack & AI systems developer. Cybersecurity undergraduate at Obafemi Awolowo University, Nigeria.
 
