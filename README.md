@@ -19,6 +19,7 @@ I build Python backends — FastAPI, MongoDB, PostgreSQL — and the AI agent sy
 **Links**
 
 - Portfolio — [goodnessolayinka.cv](https://goodnessolayinka.cv)
+- LinkedIn — [in/goodnessolayinka](https://www.linkedin.com/in/goodnessolayinka)
 - Email — [goodnessolayinka2@gmail.com](mailto:goodnessolayinka2@gmail.com)
 
 Open to backend and AI engineering internships, junior roles and freelance builds.
